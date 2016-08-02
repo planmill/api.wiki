@@ -1,4 +1,4 @@
-## Getting started with PlanMill API
+# Getting started with PlanMill API
 
 The easiest way to start exploring and using PlanMill API is using a free API tool called Postman, although you can use any client.
 
@@ -86,3 +86,4 @@ In case you use some other client application or need to get the access token pr
 
 ## Make API calls using your favorite programming language
 
+Use the "Generate code" in Postman for generating the API request in the programming language of your choice like Java, PHP, Node.js etc.
