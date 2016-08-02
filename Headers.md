@@ -1,4 +1,4 @@
-### x-PLANMILL HTTP-headers
+## x-PLANMILL HTTP-headers
 
 All http-headers starting with x-PLANMILL- are specific to PlanMill's API only. 
 
