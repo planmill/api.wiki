@@ -2,7 +2,7 @@
 
 Our website:[www.planmill.com](http://www.planmill.com)
 
-Complete API documentation for browsing: [https://developers.planmill.com/api1_5.html](https://developers.planmill.com/api1_5.html). The html documentation is generated automatically from the RAML and JSON files in this Github repository. Credits to [https://github.com/raml2html/raml2html](https://github.com/raml2html/raml2html)
+Complete API documentation for browsing: [https://developers.planmill.com/api/index.html](https://developers.planmill.com/api/index.html). The html documentation is generated automatically from the RAML and JSON files in this Github repository. Credits to [https://github.com/raml2html/raml2html](https://github.com/raml2html/raml2html)
 
 Need help using PlanMill: [https://help.planmill.com](https://help.planmill.com)
 
