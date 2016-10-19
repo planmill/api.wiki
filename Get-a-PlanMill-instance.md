@@ -1,0 +1,1 @@
+If you do not have a PlanMill instance where you can test the API, Please contact **support@planmill.com**. We will provide you with credentials to the OpenAPI instance.
