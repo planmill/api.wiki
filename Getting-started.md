@@ -41,7 +41,8 @@ Just click "Params" to edit the parameters and set the instance name to your own
 
 If you are not yet a PlanMill customer, go to [https://www.planmill.com/plans-pricing/](https://www.planmill.com/plans-pricing/)  , pick a suitable product package and register for Free Trial using your business email account.
 
-If you want to test only the api. go to [Request access to OpenAPI instance]()
+If you want to test only the api. go to [Request access to OpenAPI instance](https://github.com/planmill/api/wiki/Get-a-PlanMill-instance)
+
 ### Register a client for your API calls
 
  We use **Oauth2 / OpenID Connect** in PlanMill for authentication so you need to register a client in PlanMill to get API access. 
