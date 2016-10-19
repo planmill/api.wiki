@@ -25,24 +25,34 @@ Authorization based restrictions are valid also for creating, updating and delet
 ##  OAuth 2.0 and OpenID Connect Authentication
 
 OAuth 2.0 protocol introduces the HTTP header **"Authorization"** for authentication and authorization to PlanMill API endpoints. The request **header** value is a randomised string token.
-Current implementation only supports the authorization flow and the access token lifetime is configured to be 6 minutes. Refresh tokens do not expire and only one refresh token can exist per client and per user.
+Current implementation only supports the **authorization** and the **client credentials flow**. 
+
+The access token lifetime is configured to be 6 minutes. Refresh tokens do not expire and only one refresh token can exist per client and per user.
+
 To read more about the standard follow this link : http://oauth.net/2/ .
 
 ### Standard Endpoints
 
 Standard Authorization URI for PlanMill is located in the https://online.planmill.com/{instance}/api/oauth2/authorize endpoint.
+
 Required parameters **"client_id"**, **"redirect_uri"** and **"response_type"**.
+
 Optional parameters **"scope"** and **"state"**.
+
 Standard Token URI for PlanMill is located in the https://online.planmill.com/{instance}/api/oauth2/token endpoint.
+
 Required parameters **"client_id"**, **"client_secret"** and **"grant_type"**.
+
 Optional parameter **"state"**.
 
 ### Registration
 
 OAuth 2.0 usage requires the clients to be registered to the server, which provides the client with a client identifying string and a client secret. The registration also requires a redirect URI or multiple URIs in comma separated string format.
+
 The registration process can be done under the **https://online.planmill.com/{instance}/api/registrations.jsp** page.
 
 The page will also provide the public RSA key to verify OpenID Connect extension specified signed JSON Web Token "id_token" . 
+
 More information about the OpenID Connect and JWTs can be found under these urls: http://openid.net/connect/ , https://jwt.io/ .
 
 ### Non-standard endpoints
@@ -50,10 +60,10 @@ More information about the OpenID Connect and JWTs can be found under these urls
 Refresh and access tokens can be revoked through the **/api/oauth2/revoke** endpoint that requires query parameters **"client_id"**, **"client_secret"** and **"token"**.
 
 To support verification and inspection of access tokens, a non-standard token info endpoint was implemented. It can be accessed through HTTP GET protocol to **/api/oauth2/tokeninfo** endpoint.
+
 The request requires query parameters **"client_id"**, **"client_secret"** and **"access_token"**. Response is in JSON format that includes the user, the scope and the audience and expiration in seconds bound to the token.
 
-Also a userinfo endpoint was added. It can be accessed through HTTP GET request to **/api/oauth2/userinfo** endpoint and requires a Authorization header with the access token. It will provide information about the user, who is bound to the token
-and all scopes available to the user. 
+Also a userinfo endpoint was added. It can be accessed through HTTP GET request to **/api/oauth2/userinfo** endpoint and requires a Authorization header with the access token. It will provide information about the user, who is bound to the token and all scopes available to the user. 
 
 ### Scopes
 
