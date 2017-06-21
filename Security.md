@@ -69,6 +69,11 @@ Also a userinfo endpoint was added. It can be accessed through HTTP GET request 
 
 Scopes are currently implemented as the PlanMill system's access rights and the scope parameter, that is provided during an OAuth 2.0 authorization request or during a refresh token grant, is checked against the user's current access rights.
 
+
+### Implementation example
+Implementation example in Java language is available here: https://github.com/planmill/api-data-helper
+
+
 ##  HMAC Authentication (legacy)
 
 Please use Oauth2 -authentication if possible.
@@ -85,6 +90,3 @@ Real service checks authentication data, e.g. uniqueness of nonce. For more deta
 
 For quick prototyping you can use the https://online.planmill.com/yourinstancename/api/keytest.jsp -page (requires authentication) which generates a ready-made authentication header which you can copy paste to your API client.
 
-
-### Implementation example
-Implementation example in Java language is available here: https://github.com/planmill/api-data-helper
