@@ -26,11 +26,13 @@ HRM -> Users -> View user api key (Employeedirectory.Users view api key)
 Code example of creating webhook: 
 
 ### List of currently supported webhooks
-* account.add
-* account.update
-* account.delete 
-* dayreport.add
-* dayreport.update
+* Accounts
+    * account.add
+    * account.update
+    * account.delete 
+* TimeReports
+    * dayreport.add
+    * dayreport.update
 
 
 ### Example of hook creation
