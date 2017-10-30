@@ -4,6 +4,8 @@ Planmill service could notify external servers when some change occured in data.
 
 For example, when some account is updated, planmill will send POST request to specified url, with payload about changed object.
 
+![](https://github.com/planmill/api/blob/master/docs/webhook-service.png)
+
 ## Start using webhooks
 
 1. Create new role for API access
