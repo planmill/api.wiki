@@ -89,3 +89,5 @@ In case you use some other client application or need to get the access token pr
 ## Make API calls using your favorite programming language
 
 Use the "Generate code" in Postman for generating the API request in the programming language of your choice like Java, PHP, Node.js etc.
+
+Implementation example in Java language is available here: https://github.com/planmill/api-data-helper
