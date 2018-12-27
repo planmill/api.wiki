@@ -58,6 +58,8 @@ Select this GET /me -endpoint from the Postman Collections  -tab under PlanMill 
 
 ## Setup authentication in Postman
 
+Prerequests : Create new role for API access and create new user and assign that role. Add access to new role that you created to use api. HRM -> Users -> View user api key (Employeedirectory.Users view api key) If above access right is not added, you will get "401 Unauthorized" when you perform registration.
+
 #### *Step 1 (Register OAuth 2.0 for Postman) :*
 
 Go to [https://online.planmill.com/:instance/api/registrations.jsp](https://online.planmill.com/:instance/api/registrations.jsp)
