@@ -61,7 +61,6 @@ Select this GET /me -endpoint from the Postman Collections  -tab under PlanMill 
 ##Step 1 (Register OAuth 2.0 for Postman) :
 
 Go to [https://online.planmill.com/:instance/api/registrations.jsp](https://online.planmill.com/:instance/api/registrations.jsp)
-
                  Provide "Allowed redirect URIs" as  [https://www.getpostman.com/oauth2/callback]( https://www.getpostman.com/oauth2/callback). 
 
                  To automatically refresh access tokens select "Refresh secret, if Client ID exists" as "Yes" otherwise leave it as default "No".
