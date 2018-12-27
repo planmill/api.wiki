@@ -26,7 +26,6 @@ There are a few files in the repository which don't belong to the actual docs, s
 
 This will get all of our API calls as an easy [collection](https://www.getpostman.com/docs/consuming_api_documentation) that you can start using immediately
 
-
 ### What url do I make my API calls to?
 
 The url to the API is for Cloud customers 
@@ -47,10 +46,6 @@ If you want to test only the api. go to [Request access to OpenAPI instance](htt
 
  We use **Oauth2 / OpenID Connect** in PlanMill for authentication so you need to register a client in PlanMill to get API access. 
 
-Go to [https://online.planmill.com/**yourinstance**/api/registrations.jsp](https://online.planmill.com/yourinstance/api/registrations.jsp) 
-
-Callback url when using Postman is  [https://www.getpostman.com/oauth2/callback]( https://www.getpostman.com/oauth2/callback). If you want your client application to automatically refresh access tokens select "Refresh" yes.
-
 ### Prepare to make your first API call
 
 We have selected you the first API call you should make:
@@ -61,28 +56,36 @@ This API call is very safe as it only gets you your own user information and doe
 
 Select this GET /me -endpoint from the Postman Collections  -tab under PlanMill -collection. Remember to set the instance -parameter to your instance.
 
-### Setup authentication
+### Setup authentication in Postman
 
-1. In Postman, under the api call url, find the Authorization -tab. Select "OAuth 2.0" from the "Type" list. For further information see [Postman guide](http://www.getpostman.com/docs/helpers) section Oauth2.
+##Step 1 (Register OAuth 2.0 for Postman) :
+Go to [https://online.planmill.com/:instance/api/registrations.jsp](https://online.planmill.com/:instance/api/registrations.jsp) and provide 
+                 "Allowed redirect URIs" as  [https://www.getpostman.com/oauth2/callback]( https://www.getpostman.com/oauth2/callback). 
+                 If you want your client application to automatically refresh access tokens select "Refresh secret, if Client ID exists" as "Yes" otherwise leave it as default "No".
+                Click on Register and collect the "Current registrations" section's newly generated ## ClientId and ## ClientSecret which we are going to use it in Postman to authenticate planmill api.
+
+##Step 2 (Postman Access token setup) .  
+
+In Postman, under the api call url, find the Authorization -tab. Select "OAuth 2.0" from the "Type" list. For further information see [Postman guide](http://www.getpostman.com/docs/helpers) section Oauth2.
 
 1. Click "Get new access token"
 
-2. Enter authentication details. You will need:
+2. Enter authentication details as below
 
-	- *Authorization url:* [https://online.planmill.com/**yourinstance**/api/oauth2/authorize](https://online.planmill.com/yourinstance/api/oauth2/authorize)
-	- *Token url:* [https://online.planmill.com/**yourinstance**/api/oauth2/token](https://online.planmill.com/yourinstance/api/oauth2/authorize)
-	- *Client id:* copy from the client registration page
-	- *Client secret:* copy from the client registration page
+	- *Authorization url:* [https://online.planmill.com/:instance/api/oauth2/authorize](https://online.planmill.com/:instance/api/oauth2/authorize)
+	- *Token url:* [https://online.planmill.com/:instance/api/oauth2/token](https://online.planmill.com/:instance/api/oauth2/authorize)
+	- *Client id:* copy from the client registration page (Step 1)
+	- *Client secret:* copy from the client registration page (Step 1)
 
 You don't need to set scope (if empty it will default to the only allowed scope "openid" since we are using OpenID Connect). 
 
 Leave Grant type as "Authorization code".
 
 3. Click "Request token", a login window opens
-4. Log in to your PlanMill
-5. After succesfull login, the login window closes and you have a new access token
+4. Log in to your PlanMill instance with the authorized credentials
+5. After successful login, the login window closes and you have a new access token
 6. Select the token you just created, select "Add to Header" and click "Use token". Postman will add the token to the request headers as "Bearer"
-7. Done! You can make as many calls you would like in the next 360s while the access token is valid. After that repeat steps 2-6 to get new token (Postman will remember your settings and you don't need to register another client). 
+7. Done! You can make as many calls you would like in the next 360 seconds (Or as per the settings in your application) while the access token is valid. After that repeat steps 2-6 to get new token (Postman will remember your settings and you don't need to register another client). 
 
 In case you use some other client application or need to get the access token programmatically, here are the example requests:
 
