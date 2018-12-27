@@ -62,11 +62,13 @@ Select this GET /me -endpoint from the Postman Collections  -tab under PlanMill 
 
 Go to [https://online.planmill.com/:instance/api/registrations.jsp](https://online.planmill.com/:instance/api/registrations.jsp)
 
-    Provide "Allowed redirect URIs" as  [https://www.getpostman.com/oauth2/callback]( https://www.getpostman.com/oauth2/callback). 
+    Provide "Allowed redirect URIs" as  https://www.getpostman.com/oauth2/callback
 
-    To automatically refresh access tokens select "Refresh secret, if Client ID exists" as "Yes" otherwise leave it as default "No".
+    To automatically refresh access tokens select "Refresh secret, if Client ID exists" as "Yes" 
+otherwise leave it as default "No".
 
-    Click on Register and collect the "Current registrations" section's newly generated **ClientId** and **ClientSecret** which we are going to use it in Postman to authenticate planmill api.
+    Click on Register and collect the "Current registrations" section's newly generated 
+ClientId and ClientSecret which we are going to use it in Postman to authenticate planmill api.
 
 ### *Step 2 (Postman Access token setup) *
 
