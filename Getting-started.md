@@ -56,19 +56,19 @@ This API call is very safe as it only gets you your own user information and doe
 
 Select this GET /me -endpoint from the Postman Collections  -tab under PlanMill -collection. Remember to set the instance -parameter to your instance.
 
-### Setup authentication in Postman
+## Setup authentication in Postman
 
-##Step 1 (Register OAuth 2.0 for Postman) :
+### *Step 1 (Register OAuth 2.0 for Postman) :*
 
 Go to [https://online.planmill.com/:instance/api/registrations.jsp](https://online.planmill.com/:instance/api/registrations.jsp)
 
-Provide "Allowed redirect URIs" as  [https://www.getpostman.com/oauth2/callback]( https://www.getpostman.com/oauth2/callback). 
+    Provide "Allowed redirect URIs" as  [https://www.getpostman.com/oauth2/callback]( https://www.getpostman.com/oauth2/callback). 
 
-To automatically refresh access tokens select "Refresh secret, if Client ID exists" as "Yes" otherwise leave it as default "No".
+    To automatically refresh access tokens select "Refresh secret, if Client ID exists" as "Yes" otherwise leave it as default "No".
 
-Click on Register and collect the "Current registrations" section's newly generated **ClientId** and **ClientSecret** which we are going to use it in Postman to authenticate planmill api.
+    Click on Register and collect the "Current registrations" section's newly generated **ClientId** and **ClientSecret** which we are going to use it in Postman to authenticate planmill api.
 
-##Step 2 (Postman Access token setup) .  
+### *Step 2 (Postman Access token setup) *
 
 In Postman, under the api call url, find the Authorization -tab. Select "OAuth 2.0" from the "Type" list. For further information see [Postman guide](http://www.getpostman.com/docs/helpers) section Oauth2.
 
