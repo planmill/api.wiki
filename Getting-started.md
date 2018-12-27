@@ -31,7 +31,7 @@ This will get all of our API calls as an easy [collection](https://www.getpostma
 
 The url to the API is for Cloud customers 
 
-    https://online.planmill.com/**YOURINSTANCE**/api/1.5
+    https://online.planmill.com/:instance/api/1.5
     
 If you have imported the API as a collection to Postman in the previous step, Postman has automatically converted the urls to use URI (path) parameters. So the url in Postman looks like this with ":instance" as the path parameter: 
 
