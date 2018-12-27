@@ -58,7 +58,7 @@ Select this GET /me -endpoint from the Postman Collections  -tab under PlanMill 
 
 ## Setup authentication in Postman
 
-### *Step 1 (Register OAuth 2.0 for Postman) :*
+#### *Step 1 (Register OAuth 2.0 for Postman) :*
 
 Go to [https://online.planmill.com/:instance/api/registrations.jsp](https://online.planmill.com/:instance/api/registrations.jsp)
 
@@ -68,7 +68,7 @@ Go to [https://online.planmill.com/:instance/api/registrations.jsp](https://onli
 
     Click on Register and collect the "Current registrations" section's newly generated ClientId and ClientSecret which we are going to use it in Postman to authenticate planmill api.
 
-### *Step 2 (Postman Access token setup) *
+#### *Step 2 (Postman Access token setup)*
 
 In Postman, under the api call url, find the Authorization -tab. Select "OAuth 2.0" from the "Type" list. For further information see [Postman guide](http://www.getpostman.com/docs/helpers) section Oauth2.
 
