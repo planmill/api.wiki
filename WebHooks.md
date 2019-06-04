@@ -28,21 +28,14 @@ HRM -> Users -> View user api key (Employeedirectory.Users view api key)
 Code example of creating webhook: 
 
 ### List of currently supported webhooks
-* Accounts
-    * account.add
-    * account.update
-    * account.delete 
-* TimeReports
-    * dayreport.add
-    * dayreport.update
 
+See API docs for currently supported webhooks:
+https://developers.planmill.com/api/#hooks
 
 ### Example of hook creation
 
 POST https://online.planmill.com/YOURINSTANCE/api/1.5/hook
 {"hook":"account.update", "url":"http://YOUR_SERVER/accountupdate"}
-
-API docs: https://developers.planmill.com/api/#hooks
 
 Code example: https://github.com/planmill/api-data-helper/blob/master/src/test/java/com/planmill/api/datahelper/test/WebHooks.java
 
