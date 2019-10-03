@@ -18,11 +18,10 @@ HRM -> Users -> View user api key (Employeedirectory.Users view api key)
     * E.g. http://YOUR_SERVER/accountupdate
 1. Create hook with HTTP request
     * POST https://online.planmill.com/YOURINSTANCE/api/1.5/hook
-    * {"hook":"account.update", "url":"http://YOUR_SERVER/accountupdate"}
+    * {"hook":"request.update", "url":"http://YOUR_SERVER/accountupdate",  "eventUser":545, "eventProject" : 66}
+        eventUser and eventProject is optional. "request.update" and "timereport.update" supported for these optional parameters.
 1. Change name of some account, and observe trigger in your service
-    * POST {"hook":"account.update","eventUser":1,"Id":123}
-
-
+    * POST {"hook":"request.update","url":"http://YOUR_SERVER/accountupdate","Id":123}
 
 ## Technical details
 
@@ -85,3 +84,5 @@ If your service return non 2xx HTTP status or service is not reachable, error wi
 - By default only 10 hook triggers can be fired on one action at the max 
 - payload exclusion list is possible for specific fields
 - payload can be excluded fully from hooks by custom configuration
+- Only "https" endpoints can be registered as triggering url.
+- Here eventUser, eventProject supported only for request.update and timereport.update
