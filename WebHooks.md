@@ -48,6 +48,44 @@ Code example of listening for hook: https://github.com/planmill/api-data-helper/
 
 If your service return non 2xx HTTP status or service is not reachable, error will be logged for further investigation. Planmill don't provide access for these logs. 
 
+<table>
+<thead>
+<tr>
+<th>Event</th>
+<th>Item Type</th>
+<th>Description</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>project.add</td><td>Project</td><td>Subscribe to new project creation</td></tr>
+<tr>project.update</td><td>Project</td><td>Subscribe to project updates</td></tr>
+<tr>project.delete</td><td>Project</td><td>Subscribe to project delete</td></tr>
+<td>request.add</td><td>Request</td><td>Subscribe to new request creation</td></tr>
+<tr>request.update</td><td>Request</td><td>Subscribe to request updates. eventUser and eventProject supported</td></tr>
+<tr>request.delete</td><td>Request</td><td>Subscribe to request delete</td></tr>
+<td>account.add</td><td>Account</td><td>Subscribe to new account creation</td></tr>
+<tr>account.update</td><td>Account</td><td>Subscribe to account updates</td></tr>
+<tr>account.delete</td><td>Account</td><td>Subscribe to account delete</td></tr>
+<td>timereport.add</td><td>Timereport</td><td>Subscribe to timereport creation</td></tr>
+<td>timereport.readyforacceptance</td><td>Timereport</td><td>Subscribe to timereport readyforacceptance</td></tr>
+<td>timereport.update</td><td>Timereport</td><td>Subscribe to timereport updates. eventUser and eventProject supported</td></tr>
+<td>timereport.delete</td><td>Timereport</td><td>Subscribe to timereport delete</td></tr>
+<td>task.add</td><td>Task</td><td>Subscribe to new task creation</td></tr>
+<tr>task.update</td><td>Task</td><td>Subscribe to task updates</td></tr>
+<tr>task.delete</td><td>Task</td><td>Subscribe to task delete</td></tr>
+<td>team.add</td><td>Team</td><td>Subscribe to new team creation</td></tr>
+<tr>team.update</td><td>Team</td><td>Subscribe to team updates</td></tr>
+<tr>team.delete</td><td>Team</td><td>Subscribe to team delete</td></tr>
+<td>user.add</td><td>User</td><td>Subscribe to new user creation</td></tr>
+<tr>user.update</td><td>User</td><td>Subscribe to user updates</td></tr>
+<tr>user.delete</td><td>User</td><td>Subscribe to user delete</td></tr>
+<td>assignment.add</td><td>Assignment</td><td>Subscribe to new assignment creation</td></tr>
+<tr>assignment.update</td><td>Assignment</td><td>Subscribe to assignment updates</td></tr>
+<tr>assignment.delete</td><td>Assignment</td><td>Subscribe to assignment delete</td></tr></tr>
+</tbody>
+</table>	
+
 <h5>Limitations : </h5>
 
 - By default only 10 hook triggers can be fired on one action at the max 
