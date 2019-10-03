@@ -23,6 +23,7 @@ HRM -> Users -> View user api key (Employeedirectory.Users view api key)
     * POST {"hook":"account.update","eventUser":1,"Id":123}
 
 
+
 ## Technical details
 
 Code example of creating webhook: 
@@ -47,5 +48,16 @@ Code example of listening for hook: https://github.com/planmill/api-data-helper/
 
 If your service return non 2xx HTTP status or service is not reachable, error will be logged for further investigation. Planmill don't provide access for these logs. 
 
+Resource	add support	update support	delete support	readyforacceptance	extra details
+Project	yes	yes	yes	No	
+Account	yes	yes	yes		
+Request	yes	yes	yes		By eventUser and eventProject supported
+Absence	yes	yes	yes		By eventUser and eventProject supported
+Timecard (dayreport)	yes	yes	No		UI updates are not getting hooks updates only API updates can be supported by hooks
+TimeSheet (timereport)	yes	yes	yes		
+Team	yes	yes	yes		
+Assignment	yes	yes	yes		
+User	yes	yes	yes		
+Task	yes	yes	yes		
 
 
