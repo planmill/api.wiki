@@ -49,18 +49,12 @@ Code example of listening for hook: https://github.com/planmill/api-data-helper/
 If your service return non 2xx HTTP status or service is not reachable, error will be logged for further investigation. Planmill don't provide access for these logs. 
 
 <table>
-<thead>
-<tr>
-<th>Event</th>
-<th>Item Type</th>
-<th>Description</th>
-</tr>
-</thead>
+<thead><tr><th>Event</th><th>Item Type</th><th>Description</th></tr></thead>
 <tbody>
 <tr><td>project.add</td><td>Project</td><td>Subscribe to new project creation</td></tr>
 <tr><td>project.update</td><td>Project</td><td>Subscribe to project updates</td></tr>
 <tr><td>project.delete</td><td>Project</td><td>Subscribe to project delete</td></tr>
-<td><td>request.add</td><td>Request</td><td>Subscribe to new request creation</td></tr>
+<tr><td>request.add</td><td>Request</td><td>Subscribe to new request creation</td></tr>
 <tr><td>request.update</td><td>Request</td><td>Subscribe to request updates. eventUser and eventProject supported</td></tr>
 <tr><td>request.delete</td><td>Request</td><td>Subscribe to request delete</td></tr>
 <tr><td>account.add</td><td>Account</td><td>Subscribe to new account creation</td></tr>
@@ -81,9 +75,10 @@ If your service return non 2xx HTTP status or service is not reachable, error wi
 <tr><td>user.delete</td><td>User</td><td>Subscribe to user delete</td></tr>
 <tr><td>assignment.add</td><td>Assignment</td><td>Subscribe to new assignment creation</td></tr>
 <tr><td>assignment.update</td><td>Assignment</td><td>Subscribe to assignment updates</td></tr>
-<tr><td>assignment.delete</td><td>Assignment</td><td>Subscribe to assignment delete</td></tr></tr>
+<tr><td>assignment.delete</td><td>Assignment</td><td>Subscribe to assignment delete</td></tr>
 </tbody>
 </table>		
+		
 
 <h5>Limitations : </h5>
 
