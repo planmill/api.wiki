@@ -105,7 +105,7 @@ If your service return non 2xx HTTP status or service is not reachable, error wi
 <td>Yes</td>
 <td>Yes</td>
 <td>Yes</td>
-<td>No</td>
+<td>Yes</td>
 <td>eventUser and eventProject supported</td>
 </tr>
 <tr>
