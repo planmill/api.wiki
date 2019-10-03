@@ -144,3 +144,8 @@ If your service return non 2xx HTTP status or service is not reachable, error wi
 </table>		
 
 
+<h5>Limitations : </h5>
+
+- By default only 10 hook triggers can be fired on one action at the max 
+- payload exclusion list is possible for specific fields
+- payload can be excluded fully from hooks by custom configuration
