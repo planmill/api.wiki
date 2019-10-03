@@ -48,7 +48,29 @@ Code example of listening for hook: https://github.com/planmill/api-data-helper/
 
 If your service return non 2xx HTTP status or service is not reachable, error will be logged for further investigation. Planmill don't provide access for these logs. 
 
-Resource	add support	update support	delete support	readyforacceptance	extra details
+<table>
+<thead>
+<tr>
+<th>Resource</th>
+<th>add</th>
+<th>update</th>
+<th>delete</th>
+<th>readyforacceptance</th>
+<th>extra details</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Project</td>
+<td>Yes</td>
+<td>Yes</td>
+<td>Yes</td>
+<td>No</td>
+<td></td>
+</tr>
+</tbody>
+</table>
+
 Project	yes	yes	yes	No	
 Account	yes	yes	yes		
 Request	yes	yes	yes		By eventUser and eventProject supported
