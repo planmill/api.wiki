@@ -68,18 +68,79 @@ If your service return non 2xx HTTP status or service is not reachable, error wi
 <td>No</td>
 <td></td>
 </tr>
+<tr>
+<td>Request</td>
+<td>Yes</td>
+<td>Yes</td>
+<td>Yes</td>
+<td>No</td>
+<td>eventUser and eventProject supported</td>
+</tr>
+<tr>
+<td>Account</td>
+<td>Yes</td>
+<td>Yes</td>
+<td>Yes</td>
+<td>No</td>
+<td></td>
+</tr>
+<tr>
+<td>Timecard (dayreport)</td>
+<td>Yes</td>
+<td>Yes</td>
+<td>No</td>
+<td>No</td>
+<td>UI updates are not getting hooks updates only API updates can be supported by hooks</td>
+</tr>
+<tr>
+<td>TimeSheet (timereport)</td>
+<td>Yes</td>
+<td>Yes</td>
+<td>Yes</td>
+<td>No</td>
+<td></td>
+</tr>
+<tr>
+<td>Absence</td>
+<td>Yes</td>
+<td>Yes</td>
+<td>Yes</td>
+<td>No</td>
+<td>eventUser and eventProject supported</td>
+</tr>
+<tr>
+<td>Task</td>
+<td>Yes</td>
+<td>Yes</td>
+<td>Yes</td>
+<td>No</td>
+<td></td>
+</tr>
+<tr>
+<td>Team</td>
+<td>Yes</td>
+<td>Yes</td>
+<td>Yes</td>
+<td>No</td>
+<td></td>
+</tr>
+<tr>
+<td>User</td>
+<td>Yes</td>
+<td>Yes</td>
+<td>Yes</td>
+<td>No</td>
+<td></td>
+</tr>
+<tr>
+<td>Assignment</td>
+<td>Yes</td>
+<td>Yes</td>
+<td>Yes</td>
+<td>No</td>
+<td></td>
+</tr>
 </tbody>
-</table>
-
-Project	yes	yes	yes	No	
-Account	yes	yes	yes		
-Request	yes	yes	yes		By eventUser and eventProject supported
-Absence	yes	yes	yes		By eventUser and eventProject supported
-Timecard (dayreport)	yes	yes	No		UI updates are not getting hooks updates only API updates can be supported by hooks
-TimeSheet (timereport)	yes	yes	yes		
-Team	yes	yes	yes		
-Assignment	yes	yes	yes		
-User	yes	yes	yes		
-Task	yes	yes	yes		
+</table>		
 
 
