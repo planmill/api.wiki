@@ -85,7 +85,7 @@ In Postman, under the api call url, find the Authorization -tab. Select "OAuth 2
 
 You don't need to set scope (if empty it will default to the only allowed scope "openid" since we are using OpenID Connect). 
 
-Leave Grant type as "Authorization code".
+Leave Grant type as "Client Credentials".
 
 3. Click "Request token", a login window opens
 4. Log in to your PlanMill instance with the authorized credentials
