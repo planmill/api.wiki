@@ -70,7 +70,7 @@ or
 
 	- Provide "Allowed redirect URIs" as  https://www.getpostman.com/oauth2/callback
 
-	- To automatically refresh access tokens select "Refresh secret, if Client ID exists" as "Yes" otherwise leave it as default "No".
+	- To automatically refresh access tokens select "Refresh secret, if Client ID exists" as "Yes" otherwise leave it as default "Yes".
 
 	- Click on Register and collect the "Current registrations" section's newly generated ClientId and ClientSecret which we are going to use it in Postman to authenticate planmill api.
 
