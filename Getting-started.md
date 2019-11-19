@@ -62,7 +62,7 @@ Prerequests : Create new role for API access and create new user and assign that
 
 #### *Step 1 (Register OAuth 2.0 for Postman) :*
 
-Go to [https://online.planmill.com/:instance/api/registrations.jsp](https://online.planmill.com/:instance/api/registrations.jsp)
+Go to [https://online.planmill.com/:instance/api/registrations.jsp](https://online.planmill.com/:instance/api/registrations.jsp) or "People->My Page->Registerations" link in Planmill
 
 	- Provide "Allowed redirect URIs" as  https://www.getpostman.com/oauth2/callback
 
