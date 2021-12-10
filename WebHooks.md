@@ -39,7 +39,7 @@ POST https://online.planmill.com/YOURINSTANCE/api/1.5/hook
 
 Code example: https://github.com/planmill/api-data-helper/blob/master/src/test/java/com/planmill/api/datahelper/test/WebHooks.java
 
-### Example of POST message to provided URL
+### Example of POST message to provided URL (Check the access from System.Hooks.Definitions.account before performing this action ,for example)
 
 {"hook":"account.update","eventUser":50,"Id":1104}
 
