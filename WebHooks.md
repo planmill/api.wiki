@@ -34,7 +34,7 @@ https://developers.planmill.com/api/#hooks
 
 ### Example of hook creation
 
-POST https://online.planmill.com/YOURINSTANCE/api/1.5/hook
+POST https://online.planmill.com/YOURINSTANCE/api/1.5/hooks
 {"hook":"account.update", "url":"http://YOUR_SERVER/accountupdate"}
 
 Code example: https://github.com/planmill/api-data-helper/blob/master/src/test/java/com/planmill/api/datahelper/test/WebHooks.java
