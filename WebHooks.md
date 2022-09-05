@@ -37,7 +37,9 @@ https://developers.planmill.com/api/#hooks
 ### Example of hook creation
 
 POST https://online.planmill.com/YOURINSTANCE/api/1.5/hooks
-{"hook":"account.update", "url":"http://YOUR_SERVER/accountupdate"}
+{"hook":"account.update", "url":"[http://YOUR_SERVER/accountupdate](https://eocg6axp4w2fwq9.m.pipedream.net)"}
+
+Here https://eocg6axp4w2fwq9.m.pipedream.net is an URL which is going to get the triggered events which was created by login into pipedream.net for example
 
 Code example: https://github.com/planmill/api-data-helper/blob/master/src/test/java/com/planmill/api/datahelper/test/WebHooks.java
 
