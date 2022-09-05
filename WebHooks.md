@@ -59,6 +59,10 @@ If your service return non 2xx HTTP status or service is not reachable, error wi
 <tr><td>account.add</td><td>Account</td><td>Subscribe to new account creation</td></tr>
 <tr><td>account.update</td><td>Account</td><td>Subscribe to account updates</td></tr>
 <tr><td>account.delete</td><td>Account</td><td>Subscribe to account delete</td></tr>
+<tr><td>absence.add</td><td>Absence</td><td>Subscribe to absence add</td></tr>
+<tr><td>absence.update</td><td>Absence</td><td>Subscribe to absence update</td></tr>
+<tr><td>absence.delete</td><td>Absence</td><td>Subscribe to absence delete</td></tr>
+<tr><td>absence.readyforacceptance</td><td>Absence</td><td>Subscribe to absence readyforacceptance</td></tr>
 <tr><td>timereport.add</td><td>Timereport</td><td>Subscribe to timereport creation</td></tr>
 <tr><td>timereport.readyforacceptance</td><td>Timereport</td><td>Subscribe to timereport readyforacceptance</td></tr>
 <tr><td>timereport.update</td><td>Timereport</td><td>Subscribe to timereport updates. eventUser and eventProject supported</td></tr>
