@@ -1,5 +1,7 @@
 # WebHooks
 
+## Flow Diagram of Planmill Webhooks
+
 Planmill service could notify external servers when some change occured in data. This is done with webhooks. 
 
 For example, when some account is updated, planmill will send POST request to specified url, with payload about changed object.
