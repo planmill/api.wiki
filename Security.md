@@ -27,7 +27,7 @@ Authorization based restrictions are valid also for creating, updating and delet
 OAuth 2.0 protocol introduces the HTTP header **"Authorization"** for authentication and authorization to PlanMill API endpoints. The request **header** value is a randomised string token.
 Current implementation only supports the **authorization** and the **client credentials flow**. 
 
-The access token lifetime is configured to be 6 minutes. Refresh tokens do not expire and only one refresh token can exist per client and per user.
+The access token lifetime is configured to be 60 minutes. Refresh tokens do not expire and only one refresh token can exist per client and per user.
 
 To read more about the standard follow this link : http://oauth.net/2/ .
 
