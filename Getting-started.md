@@ -95,7 +95,7 @@ Leave Grant type as "Client Credentials".
 4. Log in to your PlanMill instance with the authorized credentials
 5. After successful login, the login window closes and you have a new access token
 6. Select the token you just created, select "Add to Header" and click "Use token". Postman will add the token to the request headers as "Bearer"
-7. Done! You can make as many calls you would like in the next 360 seconds (Or as per the settings in your application) while the access token is valid. After that repeat steps 2-6 to get new token (Postman will remember your settings and you don't need to register another client). 
+7. Done! You can make as many calls you would like in the next 60 mins while the access token is valid. After that repeat steps 2-6 to get new token (Postman will remember your settings and you don't need to register another client). 
 
 In case you use some other client application or need to get the access token programmatically, here are the example requests:
 
