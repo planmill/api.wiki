@@ -24,4 +24,4 @@ Delete single resources. Not supported for deleting collections, e.g. DELETE /ti
 
 ## Mass operations (batch)
 
-Multiple different API requests can be combined to one JSON array and posted at the same time. See more information from the API documentation [/batch -endpoint](https://developers.planmill.com/api1_5.html#batch)
+Multiple different API requests can be combined to one JSON array and posted at the same time. See more information from the API documentation [/batch -endpoint](https://developers.planmill.com/api_docs/#batch)
