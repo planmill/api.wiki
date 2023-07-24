@@ -12,3 +12,7 @@ Filtering **can** be done using **any of the columns as filters**, even if they 
 Metadata -enpoints return the format of the fields handled by the endpoint. Note that format **effortunit** means the data is returned always in minutes (regardless of the name of the field). To get hours, divide the number with 60.
 
 If you still find that data is returned in incorrect format from some endpoint it's usually because some individual text field contains numbers and is missing datatype information in our system. Please contact our support so we can fix it.
+
+## Selecting necessary fields in GET
+
+You may remove non-required fields from results of those GET-commands which correspond with tables for PlanMill modules. For this, login as API user, select a PlanMill module (such as Accounts), choose "Table settings" in the right top of the table and remove a column, corresponding with the field, from selected column. Removing a column which corresponds to a required field has no effect, and selecting a column that has no corresponding field in API has no effect. 
