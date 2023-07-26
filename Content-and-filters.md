@@ -15,4 +15,6 @@ If you still find that data is returned in incorrect format from some endpoint i
 
 ## Selecting necessary fields in GET
 
-You may remove non-required fields from results of those GET-commands which correspond with tables for PlanMill modules. This functionality is off by default, contact Planmill maintenance to switch it on. For this functionality, login as API user, select a PlanMill module (such as Accounts), choose "Table settings" in the right top of the table and remove a column, corresponding with the field, from selected column. Removing a column which corresponds to a required field has no effect, and selecting a column that has no corresponding field in API has no effect. 
+You may remove non-required fields from results of those GET-commands which correspond with tables for PlanMill modules. This functionality is off by default, contact Planmill maintenance to switch it on. 
+
+To select necessary fields, login as API user, select a PlanMill module (such as Accounts), choose "Table settings" in the right top of the table and remove a column, corresponding with the field, from selected column. Removing a column which corresponds to a obligatory field has no effect, and selecting a column that has no corresponding field in API has no effect. Currently it is not documented which fields are obligatory. 
