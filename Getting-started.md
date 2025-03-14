@@ -106,5 +106,6 @@ Use the "Generate code" in Postman for generating the API request in the program
 Implementation example in Java language is available here: https://github.com/planmill/api-data-helper
 
 Our OAuth 2.0 npm package and the example API tool application, implemented in Node.js using JavaScript, are available here:
-🔗 OAuth 2.0 npm package: https://www.npmjs.com/package/planmill-oauth2.0?activeTab=readme 
-🔗 Example API tool application: https://github.com/planmill/pm-api-tool
+
+	- OAuth 2.0 npm package: https://www.npmjs.com/package/planmill-oauth2.0?activeTab=readme 
+        - Example API tool application: https://github.com/planmill/pm-api-tool
