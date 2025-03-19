@@ -73,18 +73,11 @@ Scopes are currently implemented as the PlanMill system's access rights and the 
 ### Implementation example
 Implementation example in Java language is available here: https://github.com/planmill/api-data-helper
 
+Our OAuth 2.0 npm package and the example API tool application, implemented in Node.js using JavaScript, are available here:
 
-##  HMAC Authentication (legacy)
+OAuth 2.0 npm package: https://www.npmjs.com/package/planmill-oauth2.0?activeTab=readme
 
-Please use Oauth2 -authentication if possible.
-
-API is secured with secure information in a HTTP-header in each request. Information is similar to data used in OAuth 1.0 or digest. 
-
-The authentication header contains the API user's id, a client generated nonce, timestamp and a signature. **Note that the Authentication header is base-64 encoded (SHA256)**
-
-More information and an example about the authentication header can be found here: [Authentication example](authexample.html)
-
-Real service checks authentication data, e.g. uniqueness of nonce. For more details see each endpoints documentation for authentication header values. 
+Example API tool application: https://github.com/planmill/pm-api-tool
 
 ### Trying out API with Postman, SoapUi or other tool and need authentication?
 
