@@ -19,7 +19,7 @@ HRM -> Users -> View user api key (Employeedirectory.Users view api key)
 1. Setup service that will listen for requests
     * E.g. http://YOUR_SERVER/accountupdate
 1. Create hook with HTTP request
-    * POST https://online.planmill.com/YOURINSTANCE/api/1.5/hook
+    * POST https://online.planmill.com/YOURINSTANCE/api/1.5/hooks
     * {"hook":"request.update", "url":"http://YOUR_SERVER/accountupdate",  "eventUser":545, "eventProject" : 66}
        <p> eventUser and eventProject is optional. "request.update" and "timereport.update" supported for these optional parameters.</p>
 1. Change name of some account, and observe trigger in your service
