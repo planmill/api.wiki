@@ -31,10 +31,10 @@ Code example of creating webhook:
 
 ### List of currently supported webhooks
 
-See API docs for currently supported webhooks:
-https://developers.planmill.com/api/#hooks
+See [API docs](https://developers.planmill.com/api/#hooks) for currently supported webhooks.
 
-[JSON Schema of a triggered hook](https://tiny-marshmallow-f2dd6c.netlify.app/api_docs/triggered_hook.schema)
+
+[JSON Schema of a triggered hook](https://tiny-marshmallow-f2dd6c.netlify.app/api_docs/triggered_hook.schema).
 
 ### Example of hook creation
 
@@ -43,7 +43,7 @@ POST https://online.planmill.com/YOURINSTANCE/api/1.5/hooks
 
 Here https://eocg6axp4w2fwq9.m.pipedream.net is an URL which is going to get the triggered events which was created by login into pipestream.net for example (Read https://pipedream.com/docs/quickstart/#add-an-http-webhook-trigger)
 
-Code example: https://github.com/planmill/api-data-helper/blob/master/src/test/java/com/planmill/api/datahelper/test/WebHooks.java
+[Code example](https://github.com/planmill/api-data-helper/blob/master/src/test/java/com/planmill/api/datahelper/test/WebHooks.java): 
 
 ### Example of POST message to provided URL (Check the access from System.Hooks.Definitions.account before performing this action ,for example)
 
