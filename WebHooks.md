@@ -34,6 +34,8 @@ Code example of creating webhook:
 See API docs for currently supported webhooks:
 https://developers.planmill.com/api/#hooks
 
+[JSON Schema of a triggered hook](https://tiny-marshmallow-f2dd6c.netlify.app/api_docs/triggered_hook.schema)
+
 ### Example of hook creation
 
 POST https://online.planmill.com/YOURINSTANCE/api/1.5/hooks
