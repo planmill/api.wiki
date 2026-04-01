@@ -27,14 +27,13 @@ HRM -> Users -> View user api key (Employeedirectory.Users view api key)
 
 ## Technical details
 
-Code example of creating webhook: 
-
 ### List of currently supported webhooks
 
 See [API docs](https://developers.planmill.com/api/#hooks) for currently supported webhooks.
 
-
 [JSON Schema of a triggered hook](https://tiny-marshmallow-f2dd6c.netlify.app/api_docs/triggered_hook.schema).
+
+The payload data format follows the structure of “get single” calls of the respective endpoints, but all fields use string data types. Currently, the JSON Schema for a triggered hook covers absence, account, project, opportunity, task, and time report payloads, but does not yet include assignment, request, team or user payloads.
 
 ### Example of hook creation
 
