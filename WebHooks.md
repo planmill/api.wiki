@@ -40,7 +40,7 @@ The payload data format follows the structure of “get single” calls of the r
 POST https://online.planmill.com/YOURINSTANCE/api/1.5/hooks
 {"hook":"account.update", "url":"[http://YOUR_SERVER/accountupdate]"}
 
-You may create url addresses to catch webhooks for testing purposes by following the guide here(https://pipedream.com/docs/quickstart/#add-an-http-webhook-trigger)
+You may create url addresses to catch webhooks for testing purposes by following the guide [here](https://pipedream.com/docs/quickstart/#add-an-http-webhook-trigger)
 
 [Code example](https://github.com/planmill/api-data-helper/blob/master/src/test/java/com/planmill/api/datahelper/test/WebHooks.java). 
 
