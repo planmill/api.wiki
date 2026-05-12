@@ -33,7 +33,7 @@ See [API docs](https://developers.planmill.com/api/#hooks) for currently support
 
 [JSON Schema of a triggered hook](https://tiny-marshmallow-f2dd6c.netlify.app/api_docs/triggered_hook.schema).
 
-The payload data format follows the structure of “get single” calls of the respective endpoints, but all fields use string data types. Currently, the JSON Schema for a triggered hook covers absence, account, project, opportunity, task, and time report payloads, but does not yet include assignment, request, team or user payloads.
+The payload data format follows the structure of “get single” calls of the respective endpoints, but all fields use string data types. Currently, the JSON Schema for a triggered hook covers absence, account, project, opportunity, task, and time report payloads, but does not yet include assignment, request, team or user payloads. Delete hooks do not always support payload, in case you need payload for some delete hooks currently not covered, contact PlanMill customer service. 
 
 ### Example of hook creation
 
